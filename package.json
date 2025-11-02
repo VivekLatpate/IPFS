@@ -9,6 +9,7 @@
     "typescript": "^5.0.0"
   },
   "dependencies": {
+    "mime": "^4.1.0",
     "pinata-web3": "^0.5.2"
   }
 }
